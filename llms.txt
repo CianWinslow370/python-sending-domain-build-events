@@ -1,0 +1,19 @@
+# python-sending-domain-build-events
+
+> A Python build-event service for DNS-backed sending-domain onboarding and release diagnostics.
+
+## What this repository proves
+
+User outcome: Typed build events turn SPF, DKIM and DMARC configuration into a verified release signal.
+Use case: sending-domain-onboarding
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `https://api.infrai.cc`
+
+Infrai capabilities used: dns.domain.get, dns.record.upsert, email.domain.verify, email.domain.rotate_dkim, email.event.list
+Runnable entry points: see README.md
+Verification sources: `test_domain_onboarding.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
